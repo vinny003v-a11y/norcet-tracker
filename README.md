@@ -4,7 +4,7 @@
 
 ## One-Click Download
 Download the latest APK directly:
-**[Download NORCET-Tracker.apk](https://github.com/vinny003v-a11y/norcet-tracker/releases/latest/download/NORCET-Tracker.apk)**
+**[Download NORCET-Tracker.apk](https://github.com/vinny003v-a11y/norcet-tracker/raw/main/releases/NORCET-Tracker.apk)**
 
 Install on Android (Android 7.0 – 15):
 1. Tap the download link above.
