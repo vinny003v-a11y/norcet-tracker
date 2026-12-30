@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Clipboard card -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M34,30 L74,30 Q79,30 79,35 L79,79 Q79,84 74,84 L34,84 Q29,84 29,79 L29,35 Q29,30 34,30 Z" />
+    <!-- Top clip -->
+    <path
+        android:fillColor="#CCFBF1"
+        android:pathData="M44,25 L64,25 Q67,25 67,28 L67,33 Q67,35 64,35 L44,35 Q41,35 41,33 L41,28 Q41,25 44,25 Z" />
+    <!-- Clip center hole -->
+    <path
+        android:fillColor="#0F766E"
+        android:pathData="M54,28 A2,2 0 1,0 54,32 A2,2 0 1,0 54,28 Z" />
+    <!-- ECG heartbeat line -->
+    <path
+        android:pathData="M36,46 L44,46 L48,40 L53,53 L58,37 L63,49 L66,46 L72,46"
+        android:strokeColor="#0D9488"
+        android:strokeWidth="3.2"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    <!-- Check row 1 -->
+    <path
+        android:fillColor="#10B981"
+        android:pathData="M37,59 L42,59 Q43.5,59 43.5,60.5 L43.5,65.5 Q43.5,67 42,67 L37,67 Q35.5,67 35.5,65.5 L35.5,60.5 Q35.5,59 37,59 Z" />
+    <path
+        android:pathData="M37.5,63 L39.2,64.8 L41.8,61.2"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="1.7"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    <path
+        android:fillColor="#0F766E"
+        android:pathData="M48,61.5 L71,61.5 Q72.5,61.5 72.5,63 Q72.5,64.5 71,64.5 L48,64.5 Q46.5,64.5 46.5,63 Q46.5,61.5 48,61.5 Z" />
+    <!-- Check row 2 -->
+    <path
+        android:fillColor="#10B981"
+        android:pathData="M37,71 L42,71 Q43.5,71 43.5,72.5 L43.5,77.5 Q43.5,79 42,79 L37,79 Q35.5,79 35.5,77.5 L35.5,72.5 Q35.5,71 37,71 Z" />
+    <path
+        android:pathData="M37.5,75 L39.2,76.8 L41.8,73.2"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="1.7"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    <path
+        android:fillColor="#64748B"
+        android:pathData="M48,73.5 L66,73.5 Q67.5,73.5 67.5,75 Q67.5,76.5 66,76.5 L48,76.5 Q46.5,76.5 46.5,75 Q46.5,73.5 48,73.5 Z" />
+</vector>
